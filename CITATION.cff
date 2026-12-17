@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the Lean formalization."
+title: "Beating the correlation gap in k-unit prophet secretary (Lean formalization)"
+type: software
+version: "1.0.0"
+date-released: 2026-12-16
+doi: "10.5281/zenodo.25312046"
+license: Apache-2.0
+repository-code: "https://github.com/abenenson/k-unit-prophet-secretary"
+keywords:
+  - "Lean 4"
+  - "formal verification"
+  - "Mathlib"
+  - "prophet secretary"
+  - "prophet inequalities"
+  - "online algorithms"
+  - "random order"
+authors:
+  - family-names: Benenson
+    given-names: Adam
+preferred-citation:
+  type: unpublished
+  title: "Beating the correlation gap in k-unit prophet secretary"
+  authors:
+    - family-names: Benenson
+      given-names: Adam
+  year: 2026
+  doi: "10.5281/zenodo.25312204"
+  url: "https://github.com/abenenson/k-unit-prophet-secretary/releases/tag/v1.0.0"
