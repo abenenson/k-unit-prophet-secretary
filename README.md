@@ -1,5 +1,7 @@
 # Beating the correlation gap in k-unit prophet secretary
 
+[![Lean CI](https://github.com/abenenson/k-unit-prophet-secretary/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/abenenson/k-unit-prophet-secretary/actions/workflows/lean.yml) [![Release](https://img.shields.io/github/v/release/abenenson/k-unit-prophet-secretary)](https://github.com/abenenson/k-unit-prophet-secretary/releases/latest)
+
 Independent nonnegative offers with known laws arrive in uniformly random
 order. A policy sees the current label and price, then decides
 immediately whether to spend one slot. The prophet knows all the prices and
@@ -116,7 +118,7 @@ layers. Rounding all labels by the same map preserves identical laws.
   charges displaced offers at their own prices.
   [Six integer rows](KUnitProphet/Direct/Rows.lean) certify one late bucket for
   $2 \le k \le 255$ through a [uniform bound on each interval](KUnitProphet/Direct/Small.lean).
-  For $k \ge 256$ the rule uses [$k$ late buckets](KUnitProphet/Direct/Large.lean)
+  For $k \ge 256$ the rule uses $k$ [late buckets](KUnitProphet/Direct/Large.lean)
   and an [exponential tail bound](KUnitProphet/Direct/Tilt.lean).
 * [The general model](KUnitProphet/General.lean) defines the online value
   recursively. Each step draws a uniform unseen label and an independent
